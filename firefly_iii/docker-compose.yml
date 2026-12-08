@@ -2,7 +2,7 @@ version: "3.9"
 
 services:
   firefly_iii_db:
-    image: docker.io/linuxserver/mariadb:10.11.10@sha256:118e71fcfca80622241c1d188b1ca0410672149ff1e028b360d51683efeea620
+    image: docker.io/linuxserver/mariadb:11.8.10@sha256:08fcb764d2d2dd85d72d6a0d7f6e9dea6587333350f7e9b6234d20de99a4a105
     container_name: firefly_iii_db
     environment:
       - PUID=${PUID}
