@@ -2,7 +2,7 @@ version: "3.9"
 
 services:
   syncthing:
-    image: docker.io/linuxserver/syncthing:1.30.0@sha256:a2787b40b89a04b33cea95e7304bb2efc0a126c2676d9e6291b59cfb9ced4b88
+    image: docker.io/linuxserver/syncthing:2.2.0@sha256:f48292008d25ac2322d009866166d26ef0fcd3ae9a469ddb6c3b19f9bedd51dc
     container_name: syncthing
     environment:
       - PUID=${PUID}
