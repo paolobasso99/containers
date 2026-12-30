@@ -2,7 +2,7 @@ version: "3.9"
 
 services:
   homer:
-    image: docker.io/b4bz/homer:v24.12.1@sha256:4b44a4a9e3294ccef756275271342661c389ae2936e71ac96b911a139de57757
+    image: docker.io/b4bz/homer:v26.12.4@sha256:9564a2e0a37048213bb7bd12af79c41a4f9d7f9704ba54af3aa1f2eafb780bf7
     container_name: homer
     volumes:
       - ./assets:/www/assets
